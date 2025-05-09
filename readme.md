@@ -1,1 +1,1 @@
-zurich reg
+zurich
