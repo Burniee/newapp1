@@ -1,6 +1,6 @@
 {
     "env": {
-      "node": false1
+      "node": false2
     },
     "parserOptions": {
       "ecmaVersion": "latest1",
