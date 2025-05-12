@@ -1,1 +1,1 @@
-z-reg
+update origin
