@@ -5,7 +5,7 @@ import { showStateUpdate } from '../server/script.js'
 //creates a client script that pops up 'Table loaded successfully!!' message every time todo record is loaded
 ClientScript({
     $id: Now.ID['cs0'],
-    name: 'my_client_script1',
+    name: 'my_client_script',
     table: 'incident',
     active: true,
     applies_extended: false,
@@ -26,7 +26,7 @@ BusinessRule({
     action: ['update'],
     table: 'incident',
     script: showStateUpdate,
-    name: 'LogStateChange1',
+    name: 'LogStateChange',
     order: 100,
     when: 'after',
     active: true,
